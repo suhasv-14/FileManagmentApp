@@ -1,0 +1,106 @@
+[
+  {
+    "name": "fileController.js",
+    "path": "C:\\SUHAS\\Projects\\filemanagmentapp\\server\\controllers\\fileController.js",
+    "type": "js",
+    "size": 7934,
+    "action": "view",
+    "timestamp": "2026-02-10T09:26:27.207Z"
+  },
+  {
+    "name": "sample.pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Data Structures and Applications\\sample\\sample.pdf",
+    "type": "pdf",
+    "size": 0,
+    "action": "view",
+    "timestamp": "2026-02-10T09:25:59.073Z"
+  },
+  {
+    "name": "sample.pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Data Structures and Applications\\sample/sample.pdf",
+    "type": "file",
+    "size": 0,
+    "action": "create",
+    "timestamp": "2026-02-10T09:25:20.582Z"
+  },
+  {
+    "name": "sample",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Data Structures and Applications/sample",
+    "type": "folder",
+    "size": 0,
+    "action": "create",
+    "timestamp": "2026-02-10T09:25:05.307Z"
+  },
+  {
+    "name": "Calendar of Year.pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Calendar of Year.pdf",
+    "type": "pdf",
+    "size": 171810,
+    "action": "view",
+    "timestamp": "2026-02-06T06:27:10.281Z"
+  },
+  {
+    "name": "DSA Sample.pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Data Structures and Applications\\DSA Sample.pdf",
+    "type": "pdf",
+    "size": 8960370,
+    "action": "view",
+    "timestamp": "2026-02-06T06:22:42.900Z"
+  },
+  {
+    "name": "DSA_lab_record(1).docx",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1\\Data Structures and Applications\\DSA_lab_record(1).docx",
+    "type": "docx",
+    "size": 8611424,
+    "action": "view",
+    "timestamp": "2026-02-06T06:22:25.123Z"
+  },
+  {
+    "name": "note.txt",
+    "path": "C:\\SUHAS\\M.Tech. SE\\SEM 1/note.txt",
+    "type": "file",
+    "size": 0,
+    "action": "create",
+    "timestamp": "2026-02-06T06:19:15.464Z"
+  },
+  {
+    "name": "StudentAcknowledgment.pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\Scholarship\\StudentAcknowledgment.pdf",
+    "type": "pdf",
+    "size": 288211,
+    "action": "view",
+    "timestamp": "2026-02-06T06:18:28.851Z"
+  },
+  {
+    "name": "ID.jpg",
+    "path": "C:\\SUHAS\\ID.jpg",
+    "type": "jpg",
+    "size": 169851,
+    "action": "upload",
+    "timestamp": "2026-02-06T06:15:29.619Z"
+  },
+  {
+    "name": "KEA Claim.pdf",
+    "path": "C:\\SUHAS\\KEA\\KEA Claim.pdf",
+    "type": "pdf",
+    "size": 457890,
+    "action": "view",
+    "timestamp": "2026-02-06T06:13:26.128Z"
+  },
+  {
+    "name": "ceb2ed324047de261d6dbf314a7edda0.jpg",
+    "path": "C:\\SUHAS\\Photos and Videos\\Wallpapers\\ceb2ed324047de261d6dbf314a7edda0.jpg",
+    "type": "jpg",
+    "size": 101003,
+    "action": "view",
+    "timestamp": "2026-02-06T06:11:18.490Z"
+  },
+  {
+    "name": "PG I Sem Registration Form of SUHAS V (RVCE25MSE003).pdf",
+    "path": "C:\\SUHAS\\M.Tech. SE\\PG I Sem Registration Form of SUHAS V (RVCE25MSE003).pdf",
+    "type": "pdf",
+    "size": 278229,
+    "action": "view",
+    "timestamp": "2026-02-06T06:10:59.591Z"
+  }
+]
